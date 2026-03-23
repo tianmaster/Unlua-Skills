@@ -1,0 +1,3 @@
+display_name: UnLua Debugging
+short_description: Debugging workflow for UnLua binding, callbacks, debugger setup, and runtime issues.
+default_prompt: Diagnose this repository's UnLua issue with a minimal repro, use the documented debugger and API helpers, isolate the first failing step, and return symptom, locate, and fix guidance.

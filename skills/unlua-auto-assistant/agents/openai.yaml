@@ -1,0 +1,3 @@
+display_name: UnLua Auto Assistant
+short_description: Entry skill for project-local UnLua requests that routes to the right workflow.
+default_prompt: Interpret this request using the repository's UnLua conventions, then route to the best matching skill with one primary skill, optional secondary skill, and a short reason.

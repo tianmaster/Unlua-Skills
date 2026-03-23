@@ -1,0 +1,3 @@
+display_name: UnLua Project Context
+short_description: Repository structure, source-of-truth files, and ownership map for UnLua-Ex.
+default_prompt: Locate the most relevant files for this UnLua task in the current repository, prefer project docs and examples first, and summarize ownership, source-of-truth, and next implementation target.

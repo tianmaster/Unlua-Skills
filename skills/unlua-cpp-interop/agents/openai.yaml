@@ -1,0 +1,3 @@
+display_name: UnLua Cpp Interop
+short_description: Lua and C++ interoperability patterns for UnLua, including Build.cs dependencies and call flow design.
+default_prompt: Use this repository's UnLua interop rules to solve Lua-to-C++ or C++-to-Lua requests, verify dependency configuration, and prefer documented API anchors and tutorial-backed patterns.

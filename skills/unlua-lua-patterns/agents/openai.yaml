@@ -1,0 +1,3 @@
+display_name: UnLua Lua Patterns
+short_description: Lua advanced language patterns for UnLua projects — metatables, weak tables, coroutines, closures, class inheritance, error handling, and module loading.
+default_prompt: Solve this request using verified Lua patterns from production UnLua projects. Prefer xpcall over pcall, use rawget/rawset to prevent metatable recursion, always check coroutine.resume returns, and use weak tables with explicit mode declarations. Target UE5+ and latest UnLua.

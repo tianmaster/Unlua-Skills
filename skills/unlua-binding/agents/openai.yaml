@@ -1,0 +1,3 @@
+display_name: UnLua Binding
+short_description: Bind Blueprint and C++ objects to Lua modules with correct module paths and lifecycle rules.
+default_prompt: Solve this request using the repository's UnLua binding rules, verify module paths relative to Content/Script, and prefer existing tutorial patterns before proposing new binding flows.
